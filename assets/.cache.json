@@ -1,7 +1,7 @@
 {
-  "last_date": "2026-11-18",
-  "last_msg": "Merge pull request #6 from cardonanl/gtasa-rotate",
-  "last_repo": "nicolascardona-web",
+  "last_date": "2026-11-12",
+  "last_msg": "Seguridad: RLS de columnas protegidas, validación en DB, headers y redirects",
+  "last_repo": "pasillo-publico",
   "pinned": [
     "cali-monitor",
     "EleccionesLocalesColombia2023",
